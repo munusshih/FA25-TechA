@@ -11,7 +11,7 @@
 :root {
   --margin: 1rem;
   --padding: 1rem;
-  --border-dotted: 1px solid #222;
+  --border-dotted: 3px solid #222;
 }
 
 html,
@@ -53,6 +53,11 @@ table {
   font-size: 1rem;
   line-height: 1.25;
   font-family: "Geist", sans-serif;
+}
+
+h1.title {
+  font-size: clamp(1.8rem, 12vw, 12vw);
+  line-height: 0.8;
 }
 
 h1,
