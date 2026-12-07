@@ -748,5 +748,30 @@
     "Credit (List out collaborators, tutorials, libraries, references, AI agents used)": "Data sources and research:\n-U.S. Naval Observatory (USNO) - Moon Illumination, Primary Moon Phases and Astronomical Data: https://aa.usno.navy.mil/\n-NASA JPL Horizons - Astronomical Data: https://ssd.jpl.nasa.gov/horizons/\n-Time and Date - Lunar Data: https://www.timeanddate.com/moon/\n-The Metropolitan Museum of Art - Telling Time in Ancient Egypt.\n-The British Museum - Babylonian Lunar Tablet.\n-George Lakoff and Mark Johnson - Metaphors We Live By (1980).\n\nLibraries and technology:\n-p5.js and WEBGL - https://p5js.org/\n\nAI assistance:\n-OpenAI ChatGPT and Claude - conceptual development, generative coding assistance, debugging and iterative refinement of the interactive experience.\n",
     "I certify that this submission is my own work and adheres to the course's academic integrity and open source policy.": "Yes",
     "Anyone's work inspired you at the open classroom?": "I really enjoyed Sisi's mushroom/foraging experience in Matt's section."
+  },
+  {
+    "Timestamp": "12/6/2026 23:07:03",
+    "Email Address": "choang10@pratt.edu",
+    "Your Name (First + Last Name)": "Viviann Hoang",
+    "What is your section?": "02 Munus Shih",
+    "Which Module is this?": "Project 3: Cybernetics of Live Input",
+    "Your Project Name": "VinaPulse",
+    "Your Project Description (max 2000 characters)": "Interactive somatic audio-visual work\np5.js, ml5,handPose, Web Audio API, inspired by David Alves\n\nDrawing on the vibrant atmosphere of the nightlife in Vietnam, alongside Vinahouse - a high-energy, upbeat, Vietnamese electronic and remix culture that resonated with audiences worldwide, this interactive piece reimagines and recreates that experience. It invited participants to let loose, feel the rhythm and dance freely with their hands to the beat.\n\nThe work listens to the incoming music through the Web Audio API and analyzes sudden beat hits which trigger the expanding rings and bursts of brightness, while the shift from low bass to high melodies moves the colors and circle sizes between warm, full tones and crisp, bright ones. Simultaneously, ml5.handPose tracks 21 points across moving hands, drawing colorful circular traces that gradually fade away. Participants can create their own interpretation of the music through dynamic and expressive visual choreography. \n",
+    "Is there a web or code component to your project?": "Yes",
+    "Link 1 Title": "p5 sketch",
+    "Link 1 URL": "https://editor.p5js.org/choang10/full/kz46XcbIk",
+    "Link 2 Title": "GitHub project site",
+    "Link 2 URL": "https://chauanhhoangpratt.github.io/Interactive-visual-audio-input-edm/",
+    "Link 3 Title": "",
+    "Link 3 URL": "",
+    "File 1": "/images/choang10_pratt_edu/vinapulse/file_1.mp4",
+    "File 1 description": "Performance par",
+    "File 2": "/images/choang10_pratt_edu/vinapulse/file_2.mp4",
+    "File 2 description": "Performance part 2",
+    "File 3": "/images/choang10_pratt_edu/vinapulse/file_3.png",
+    "File 3 description": "Screenshot from sketch",
+    "Credit (List out collaborators, tutorials, libraries, references, AI agents used)": "David Alves, p5.js, ml5, web audio API, music: 2 phút hơn (KAIZ Remix) by Pháo on Spotify",
+    "I certify that this submission is my own work and adheres to the course's academic integrity and open source policy.": "Yes",
+    "Anyone's work inspired you at the open classroom?": "N/A "
   }
 ]
