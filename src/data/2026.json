@@ -773,5 +773,30 @@
     "Credit (List out collaborators, tutorials, libraries, references, AI agents used)": "David Alves, p5.js, ml5, web audio API, music: 2 phút hơn (KAIZ Remix) by Pháo on Spotify",
     "I certify that this submission is my own work and adheres to the course's academic integrity and open source policy.": "Yes",
     "Anyone's work inspired you at the open classroom?": "N/A "
+  },
+  {
+    "Timestamp": "12/8/2026 0:40:42",
+    "Email Address": "slentz@pratt.edu",
+    "Your Name (First + Last Name)": "Sofia Lentz",
+    "What is your section?": "02 Munus Shih",
+    "Which Module is this?": "Project 3: Cybernetics of Live Input",
+    "Your Project Name": "Gesture Painting",
+    "Your Project Description (max 2000 characters)": "Gesture Painting is an interactive art piece where people paint with their bodies. A computer cam follows the player's hands and arms. It moves them onto a picture that fills it with color. Players have to raise a hand to start, make clear deliberate movements to paint, and once a shape is colored it can't change. Each painting is a one-of-a-kind record of how someone moved. Completed works are saved and displayed together, creating a collection built by everyone who plays. The title references \"gestural abstraction,\" the art idea that the movement of making art is the art itself.",
+    "Is there a web or code component to your project?": "No",
+    "Link 1 Title": "",
+    "Link 1 URL": "",
+    "Link 2 Title": "",
+    "Link 2 URL": "",
+    "Link 3 Title": "",
+    "Link 3 URL": "",
+    "File 1": "/images/slentz_pratt_edu/gesture_painting/file_1.png",
+    "File 1 description": "This is the gallery window with all the completed paintings together in little thumbnails. ",
+    "File 2": "/images/slentz_pratt_edu/gesture_painting/file_2.png",
+    "File 2 description": "This is one of the complete paintings up close! ",
+    "File 3": "/images/slentz_pratt_edu/gesture_painting/file_3.png",
+    "File 3 description": "Here are a couple completed paintings in the gallery. ",
+    "Credit (List out collaborators, tutorials, libraries, references, AI agents used)": "Claude",
+    "I certify that this submission is my own work and adheres to the course's academic integrity and open source policy.": "Yes",
+    "Anyone's work inspired you at the open classroom?": "N/a"
   }
 ]
