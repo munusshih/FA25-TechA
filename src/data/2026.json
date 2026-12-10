@@ -923,5 +923,30 @@
     "Credit (List out collaborators, tutorials, libraries, references, AI agents used)": "Own earlier work:\n-Lunar Flowers (my Project 2) - the flower visual system this project is built on. See that submission for its moon data credits.\n\nLibraries and technology:\n-p5.js and WEBGL - https://p5js.org/\n-Google Firebase, Cloud Firestore - live sync between phones and the laptop display - https://firebase.google.com/\n-Netlify - hosting - https://www.netlify.com/\n\nAI assistance:\n-Claude (Anthropic) - generative coding assistance, debugging, setup instructions and iterative refinement of the interactive experience.",
     "I certify that this submission is my own work and adheres to the course's academic integrity and open source policy.": "Yes",
     "Anyone's work inspired you at the open classroom?": "Not applicable"
+  },
+  {
+    "Timestamp": "12/10/2026 15:39:06",
+    "Email Address": "yjian117@pratt.edu",
+    "Your Name (First + Last Name)": "Yitong Jiang",
+    "What is your section?": "04 Matt Martin",
+    "Which Module is this?": "Project 3: Cybernetics of Live Input",
+    "Your Project Name": "Color Translator",
+    "Your Project Description (max 2000 characters)": "The project does not propose a new way to classify color. It excavates the names designers rarely use today — Werner’s nomenclature, traditional Korean and Chinese color names — and puts them back into circulation through a shared, everyday object. HEX, RGB and Pantone are useful standards, but when they become a designer’s front door to color, attention narrows to numbers and swatches, and away from materials, contexts and the subtle differences of the physical world. Color Translator is a different door: not a replacement for standard values, but a different way of meeting color.\n\nEvery capture joins a collective record. Over the course of the installation, the colors a community has translated accumulate on a projected screen — a living portrait of what color meant, and could mean, to the people who passed through.",
+    "Is there a web or code component to your project?": "Yes",
+    "Link 1 Title": "Color Translator",
+    "Link 1 URL": "https://magical-capybara-0e06a2.netlify.app",
+    "Link 2 Title": "Documentation link",
+    "Link 2 URL": "https://unique-kashata-1b7e80.netlify.app",
+    "Link 3 Title": "",
+    "Link 3 URL": "",
+    "File 1": "/images/yjian117_pratt_edu/color_translator/file_1.mp4",
+    "File 1 description": "interface1",
+    "File 2": "/images/yjian117_pratt_edu/color_translator/file_2.mp4",
+    "File 2 description": "interface2",
+    "File 3": "/images/yjian117_pratt_edu/color_translator/file_3.mp4",
+    "File 3 description": "interface3",
+    "Credit (List out collaborators, tutorials, libraries, references, AI agents used)": "collaborator:Soram Jung;Ai agent:opencode\\Chatgpt\\Claude",
+    "I certify that this submission is my own work and adheres to the course's academic integrity and open source policy.": "Yes",
+    "Anyone's work inspired you at the open classroom?": "This Project is group work and my team member is Soram Jung"
   }
 ]
