@@ -1748,5 +1748,30 @@
     "Credit (List out collaborators, tutorials, libraries, references, AI agents used)": "Data & references: Werner's Nomenclature of Colours (Patrick Syme, 1814; 2nd ed. 1821); Nicholas Rougeux's digital edition and color dataset (c82.net/werner), found through Data Is Plural; a traditional Korean color dataset (90 colors).\nLibraries: p5.js, Arduino ESP32.\nAI tools: OpenCode and Claude (Anthropic), used for coding and debugging. All AI-assisted code was reviewed, tested, and is explained in the documentation.",
     "I certify that this submission is my own work and adheres to the course's academic integrity and open source policy.": "Yes",
     "Anyone's work inspired you at the open classroom?": "No"
+  },
+  {
+    "Timestamp": "12/16/2026 14:33:59",
+    "Email Address": "mbair123@pratt.edu",
+    "Your Name (First + Last Name)": "McCauley Bair",
+    "What is your section?": "02 Munus Shih",
+    "Which Module is this?": "Project 2: Data Sculpture",
+    "Your Project Name": "what could have bloomed",
+    "Your Project Description (max 2000 characters)": "what could have bloomed is a bouquet of 29 handmade paper tulips on yellow school pencils, gathered in a plain white mug like a pencil cup on a school desk. Each tulip stands for 100,000 girls in Afghanistan who have been barred from school after 6th grade. The 24 white tulips are the 2.4 million girls shut out since the 2021 ban (UNESCO, 2026). The 5 pink tulips are based on UNESCO's projection of how fast that number is growing: roughly the girls who will finish 6th grade and be stopped this March. The tulip is Afghanistan's national flower, and every bud is closed because these girls never get to open into who they could have been. The pencils are the school supplies they aren't allowed to use, and the paper is fragile and easy to crush, like an education that was taken away so easily. From across the room it looks like a pretty bouquet; up close, the label asks you to count. The piece also lives on screen as a p5.js sketch: the tulips appear one by one in a line while a counter climbs to 2,400,000, then \"+ 500,000 more this March\" appears underneath, and hovering over any tulip tells you what it stands for. Making each tulip by hand took real time, which stopped the number from feeling abstract. What the data shows is that this number only grows: every new class of 6th graders gets added, so the ban isn't something that happened once. It's still happening.",
+    "Is there a web or code component to your project?": "Yes",
+    "Link 1 Title": "https://editor.p5js.org/mcc_bb/sketches/qkJAlpq62",
+    "Link 1 URL": "tulips with legend",
+    "Link 2 Title": "",
+    "Link 2 URL": "",
+    "Link 3 Title": "",
+    "Link 3 URL": "",
+    "File 1": "/images/mbair123_pratt_edu/what_could_have_bloomed/file_1.jpg",
+    "File 1 description": "what could have bloomed sculpture",
+    "File 2": "/images/mbair123_pratt_edu/what_could_have_bloomed/file_2.jpg",
+    "File 2 description": "close-ups",
+    "File 3": "/images/mbair123_pratt_edu/what_could_have_bloomed/file_3.jpg",
+    "File 3 description": "legend",
+    "Credit (List out collaborators, tutorials, libraries, references, AI agents used)": "UNESCO and UNICEF reports on Afghan girls' education (2024–2026), p5.js, claude helped write and debug the code",
+    "I certify that this submission is my own work and adheres to the course's academic integrity and open source policy.": "Yes",
+    "Anyone's work inspired you at the open classroom?": "Ashlyn Pelletier"
   }
 ]
